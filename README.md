@@ -1,6 +1,6 @@
 # Hola, que tal? 👋
 
-Soy Cecilio Martínez Máñez, la persona detrás del nombre del **Username** *CecilMartinz*.
+✨ Soy Cecilio Martínez Máñez, la persona detrás del **Username** *CecilMartinz* ✨
 
 🔭 Actualmente estoy cursando el ciclo de grado superior de **Desarrollo de Aplicaciones Web**.
 
